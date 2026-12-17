@@ -2,8 +2,13 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Adversarial Evasion Attacks Against Image Classifiers: FGSM and PGD Benchmark"
 authors:
-  - family-names: "[Author surname]"
-    given-names: "[Author given name]"
+  - family-names: "TU_APELLIDO"
+    given-names: "TU_NOMBRE"
 version: 1.0.0
 date-released: "2026-12-17"
 license: MIT
+doi: 10.5281/zenodo.25331513
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25331513
+    description: Archived software release (v1.0.1)

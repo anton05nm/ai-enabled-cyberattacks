@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25331513.svg)](https://doi.org/10.5281/zenodo.25331513)
+
 # Adversarial Evasion Attacks Against Image Classifiers (FGSM / PGD)
 
 Reproducible experimental pipeline accompanying the book chapter *"AI-Enabled
