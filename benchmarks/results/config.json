@@ -1,0 +1,12 @@
+{
+  "EPSILON": 0.15,
+  "PGD_ALPHA": 0.05,
+  "PGD_ITER": 7,
+  "HIDDEN_DIM": 64,
+  "EPOCHS": 60,
+  "LR": 0.5,
+  "BATCH_SIZE": 32,
+  "N_RUNS": 10,
+  "DATA_SPLIT_SEED": 42,
+  "dataset": "UCI ML handwritten digits (sklearn.datasets.load_digits)"
+}

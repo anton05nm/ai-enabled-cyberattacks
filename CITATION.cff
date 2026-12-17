@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Adversarial Evasion Attacks Against Image Classifiers: FGSM and PGD Benchmark"
+authors:
+  - family-names: "[Author surname]"
+    given-names: "[Author given name]"
+version: 1.0.0
+date-released: "2026-12-17"
+license: MIT
