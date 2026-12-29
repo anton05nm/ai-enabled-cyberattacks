@@ -1,8 +1,7 @@
-import sys, os
-sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 import numpy as np
 from src.models.mlp import MLPClassifier
 from src.attacks.pgd import pgd_attack
+
 
 def test_pgd_respects_linf_budget():
     rng = np.random.default_rng(0)
@@ -13,6 +12,7 @@ def test_pgd_respects_linf_budget():
     X_adv = pgd_attack(model, X, y, epsilon=eps, alpha=0.05, num_iter=7, seed=0)
     assert np.max(np.abs(X_adv - X)) <= eps + 1e-9
     assert X_adv.min() >= 0.0 and X_adv.max() <= 1.0
+
 
 def test_pgd_at_least_as_strong_as_fgsm():
     from src.attacks.fgsm import fgsm_attack

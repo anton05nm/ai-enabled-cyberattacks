@@ -1,7 +1,6 @@
-import sys, os
-sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 import numpy as np
 from src.models.mlp import MLPClassifier
+
 
 def test_forward_output_shape():
     model = MLPClassifier(input_dim=64, hidden_dim=32, num_classes=10, seed=0)
@@ -9,6 +8,7 @@ def test_forward_output_shape():
     probs, _ = model.forward(X)
     assert probs.shape == (5, 10)
     assert np.allclose(probs.sum(axis=1), 1.0, atol=1e-6)
+
 
 def test_training_reduces_loss():
     rng = np.random.default_rng(0)

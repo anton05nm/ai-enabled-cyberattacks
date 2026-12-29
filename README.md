@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25331513.svg)](https://doi.org/10.5281/zenodo.25331513)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25331512.svg)](https://doi.org/10.5281/zenodo.25331512)
 
 # Adversarial Evasion Attacks Against Image Classifiers (FGSM / PGD)
 
@@ -43,11 +43,21 @@ pytest tests/ -v
 python benchmarks/run_benchmark.py
 ```
 
+Exact library versions are pinned in `requirements-lock.txt` (Python 3.14). With Docker:
+```bash
+docker build -f docker/Dockerfile -t adversarial-benchmark .
+docker run --rm adversarial-benchmark
+```
+
 Results are written to `benchmarks/results/`:
 - `benchmark_runs.csv` — one row per seed (E1–E4 metrics).
 - `epsilon_sweep.csv` — accuracy vs. perturbation budget (ε), for the figure.
 - `summary_stats.json` — means, 95% CIs, and significance tests.
-- `figure_X1_architecture.png`, `figure_X2_accuracy_vs_epsilon.png`.
+- `config.json` — experimental configuration.
+- `figure_X2_accuracy_vs_epsilon.png` — drawn from `epsilon_sweep.csv`.
+
+`figure_X1_architecture.png` is a static diagram and is not regenerated.
+`environment.txt` records the hardware and software used for the published results.
 
 ## Repository structure
 ```
@@ -63,6 +73,7 @@ Results are written to `benchmarks/results/`:
 ├── benchmarks/
 │   ├── run_benchmark.py
 │   └── results/
+├── docker/Dockerfile
 └── docs/architecture.md
 ```
 

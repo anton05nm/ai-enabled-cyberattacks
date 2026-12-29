@@ -1,8 +1,7 @@
-import sys, os
-sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 import numpy as np
 from src.models.mlp import MLPClassifier
 from src.attacks.fgsm import fgsm_attack
+
 
 def test_fgsm_respects_linf_budget():
     rng = np.random.default_rng(0)
@@ -13,6 +12,7 @@ def test_fgsm_respects_linf_budget():
     X_adv = fgsm_attack(model, X, y, epsilon=eps)
     assert np.max(np.abs(X_adv - X)) <= eps + 1e-9
     assert X_adv.min() >= 0.0 and X_adv.max() <= 1.0
+
 
 def test_fgsm_degrades_accuracy_on_trained_model():
     rng = np.random.default_rng(0)

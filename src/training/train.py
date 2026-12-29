@@ -1,7 +1,5 @@
 """Baseline training loop (clean, non-adversarial training)."""
 import numpy as np
-import sys, os
-sys.path.append(os.path.join(os.path.dirname(__file__), "..", ".."))
 from src.models.mlp import MLPClassifier
 
 
